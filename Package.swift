@@ -10,13 +10,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SUDCoreKit",
-            url: "https://resource.sud.tech/developer/sdk/ios/SUDCoreKit-iOS-v3.0.0.1498.zip",
-            checksum: "08a296eccad18d7111371613bc95abdbb0a6446aa89eef598a41043fe9562b40"
+            url: "https://resource.sud.tech/developer/sdk/ios/SUDCoreKit-iOS-v3.1.0.1499.zip",
+            checksum: "51c2b1c991a025092e24bcaf5b256cdac8816e956bc40f204be1498ff895b868"
         ),
         .binaryTarget(
             name: "SUDReport",
-            url: "https://resource.sud.tech/developer/sdk/ios/SUDReport-iOS-v3.0.0.1498.zip",
-            checksum: "e4f7314982520108ee1b7e03005f439774c0302ac4b9c8f65cb23a89f0e5205b"
+            url: "https://resource.sud.tech/developer/sdk/ios/SUDReport-iOS-v3.1.0.1499.zip",
+            checksum: "7ec7bababcabb84f2b5dd6c37926db0df4be40798a527fd14041de11cff5d0ed"
         )
     ]
 )
