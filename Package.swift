@@ -8,15 +8,7 @@ let package = Package(
         .library(name: "SUDCore", targets: ["SUDCoreKit", "SUDReport"])
     ],
     targets: [
-        .binaryTarget(
-            name: "SUDCoreKit",
-            url: "https://resource.sud.tech/developer/sdk/ios/SUDCoreKit-iOS-v3.1.0.1499.zip",
-            checksum: "51c2b1c991a025092e24bcaf5b256cdac8816e956bc40f204be1498ff895b868"
-        ),
-        .binaryTarget(
-            name: "SUDReport",
-            url: "https://resource.sud.tech/developer/sdk/ios/SUDReport-iOS-v3.1.0.1499.zip",
-            checksum: "7ec7bababcabb84f2b5dd6c37926db0df4be40798a527fd14041de11cff5d0ed"
-        )
+        .binaryTarget(name: "SUDCoreKit", url: "https://nexus.sud.center/repository/ios/3.x/3.2.0/SUDCoreKit/SUDCoreKit-iOS-v3.2.0.1502.zip", checksum: "5d832758f36b972574e25e72f8fb91b68b8a7627ddd8af24b0020cd97d2f2b74"),
+        .binaryTarget(name: "SUDReport", url: "https://nexus.sud.center/repository/ios/3.x/3.2.0/SUDReport/SUDReport-iOS-v3.2.0.1502.zip", checksum: "0b7d0bf45879a0eb4a581fc5cefef9840599332fc8277cec04baa90bf913a334")
     ]
 )
