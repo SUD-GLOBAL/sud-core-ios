@@ -2,6 +2,6 @@
 
 [简体中文](README.md)
 
-`SUDCore` is the shared Swift Package Manager product for `SUDGI` and `SUDM`. It includes `SUDCoreKit` and `SUDReport` and requires iOS 15.0 or later.
+`SUDCore` includes `SUDCoreKit` and `SUDReport` and requires iOS 15.0 or later.
 
-SwiftPM adds this package when you integrate `SUDGI` or `SUDM`.
+Swift Package Manager adds `SUDCore` `3.2.0` automatically when you integrate version `3.2.0` of `SUDGI`, `SUDGI-pro`, `SUDM`, or `SudASR`.
